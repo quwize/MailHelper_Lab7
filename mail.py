@@ -1,2 +1,2 @@
 def check_email(email):
-    pass
+    return "@" in email
