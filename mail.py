@@ -1,3 +1,4 @@
+# Проверка корректности почтового адреса
 def check_email(email):
     if not email:
         raise ValueError("Пустой почтовый адрес")
