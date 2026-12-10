@@ -8,3 +8,4 @@ def send_mail(to, text):
     if not check_email(to):
         raise ValueError("Некорректный адрес получателя")
     print(f"Письмо для {to}: {text}")
+send_mail("deputygeneral@yandex.ru", "Тестовое письмо")
