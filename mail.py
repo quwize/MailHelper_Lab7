@@ -5,4 +5,6 @@ def check_email(email):
     return "@" in email and "." in email.split("@")[-1]
 
 def send_mail(to, text):
+    if not check_email(to):
+        raise ValueError("Некорректный адрес получателя")
     print(f"Письмо для {to}: {text}")
