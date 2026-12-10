@@ -5,4 +5,4 @@ def check_email(email):
     return "@" in email and "." in email.split("@")[-1]
 
 def send_mail(to, text):
-    print("Отправка:", to, text)
+    print(f"Письмо для {to}: {text}")
