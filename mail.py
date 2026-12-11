@@ -8,6 +8,8 @@ def check_email(email):
 def send_mail(to, text):
     if not check_email(to):
         raise ValueError("Некорректный адрес получателя")
+    if not text or not text.strip():
+        raise ValueError("Текст письма не может быть пустым")
     print(f"Письмо для {to}: {text}")
 
 send_mail("mosina-t1@mail.ru", "Мы очень старались! Выполнили: Галеев Артемий, Кудрявцев Дмитрий")
